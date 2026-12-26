@@ -1,0 +1,12 @@
+{
+  "name": "copy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "同じWi-Fi内のスマホとパソコンで、URL・画像・ファイルを受け渡す",
+  "scripts": {
+    "dev": "node --watch-path=server.js --watch-path=public --watch-preserve-output server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
